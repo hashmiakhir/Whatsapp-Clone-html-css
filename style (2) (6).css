@@ -134,6 +134,8 @@ filter-tabs button {
 .nav-item i {
   font-size: 18px;
   margin-bottom: 3px;
+  display: flex;
+  align-items: center;
 }
 
 .nav-item.active {
