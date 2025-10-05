@@ -1,0 +1,210 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #000;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #25D366;
+}
+
+.top-bar .icons i {
+  margin-left: 25px;
+  color: #000;
+}
+
+.search-bar {
+  height: 25px;
+  padding: 10px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  background: #f1f1f1;
+}
+
+  
+.filter-tabs {
+  display: flex;
+  gap: 20px;
+  padding: 40px 15px;
+  padding-left: none;
+  overflow-x: auto;
+  height: 100px;
+  width: auto;
+}
+
+filter-tabs button {
+  padding: 20px 40px;
+  border-radius: 50px;
+  border: 1px solid #ccc;
+  background: white;
+}
+
+#button-active {
+  background: #25D366;
+}
+
+.chat-list {
+  padding: 5px;
+}
+  
+.chat-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.chat-item img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+                      
+.chat-info {
+  flex: 1;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.chat-top {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+}
+      
+.chat-bottom {
+  display: flex;
+  justify-content: space-between;
+  color: #555;
+  font-size: 14px;
+}
+
+.fab {
+  position: fixed;
+  bottom: 75px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #fff;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #555;
+  font-size: 12px;
+}
+
+.nav-item i {
+  font-size: 18px;
+  margin-bottom: 3px;
+}
+
+.nav-item.active {
+  color: #25D366;
+}
+
+
+
+            
+
+                          
+                    
+                
+                            
+                    
+                                    
+                                      
+
+                                    
+                                          
+                                              
+
+                                              
+                                                  
+                                                      
+
+                                                    
+                                                  
+                                                                
+                                                                    
+                                                              
+
+                                                                      
+                                                                          
+                                                                          
+                                                                              
+
+                                                                              
+                                                                            
+                                                                              
+                                                                                    
+                                                                                        
+                                                                                          
+
+                                                                                            
+                                                                                              
+                                                                                                
+                                                                                                  
+                                                                                                      
+                                                                                                          
+
+
+                                                                                                        
+                                                                                                        
+                                                                                                            
+                                                                                                            
+                                                                                                              
+                                                                                                                  
+                                                                                                                    
+
+                                                                                                                      
+                                                                                                                          
+                                                                                                                            
+
+                                                                                                                              
+
+                                                                                                                    
+                                                                                                                                  
+                                                                                                                                    
+                                                                                                                                    
+
+                                                                                                                                    
+                                                                                                                                    
+                                                                                                                              
